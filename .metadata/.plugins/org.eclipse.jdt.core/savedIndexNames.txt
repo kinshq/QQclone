@@ -1,0 +1,8 @@
+INDEX VERSION 1.131+D:\java-wprkspace\自己创建QQ项目\.metadata\.plugins\org.eclipse.jdt.core
+3413725848.index
+2719130797.index
+3503697611.index
+1865797976.index
+3941596985.index
+721794114.index
+1308622696.index

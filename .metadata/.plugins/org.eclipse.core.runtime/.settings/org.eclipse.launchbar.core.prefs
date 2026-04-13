@@ -1,0 +1,9 @@
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,\u672C\u5730/arch=x86_64
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,\u672C\u5730/name=\u672C\u5730
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,\u672C\u5730/os=win32
+configDescList=org.eclipse.launchbar.core.descriptorType.default\:Test,org.eclipse.launchbar.core.descriptorType.default\:Selenuimtest,org.eclipse.launchbar.core.descriptorType.default\:QqFriendList,org.eclipse.launchbar.core.descriptorType.default\:Qqchat,org.eclipse.launchbar.core.descriptorType.default\:MyServerFrame,org.eclipse.launchbar.core.descriptorType.default\:QqClientLogin
+eclipse.preferences.version=1
+org.eclipse.launchbar.core.descriptorType.default\:MyServerFrame/activeLaunchMode=run
+org.eclipse.launchbar.core.descriptorType.default\:MyServerFrame/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:\u672C\u5730
+org.eclipse.launchbar.core.descriptorType.default\:QqClientLogin/activeLaunchMode=coverage
+org.eclipse.launchbar.core.descriptorType.default\:Selenuimtest/activeLaunchMode=coverage
